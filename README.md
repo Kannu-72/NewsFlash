@@ -1,73 +1,86 @@
-# Welcome to your Lovable project
+💡 Project Title: NewsFlash – The Smart Personalized News Platform
+🧠 Tech Stack:
 
-## Project info
+Frontend: React.js, Redux Toolkit (or Context API), TailwindCSS / Material-UI
 
-**URL**: https://lovable.dev/projects/105e2633-ebfe-4b16-99fd-80771d79bf1a
+Backend: Node.js, Express.js
 
-## How can I edit this code?
+Database: MongoDB (Mongoose)
 
-There are several ways of editing your application.
+Optional: JWT for authentication, Cloudinary for image uploads, Socket.io for live updates, and an external News API
 
-**Use Lovable**
+🚀 Project Description:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/105e2633-ebfe-4b16-99fd-80771d79bf1a) and start prompting.
+NewsFlash is a modern, real-time web app that delivers breaking news, trending stories, and personalized content. Users can explore news by category, follow favorite topics, get AI-powered summaries, and interact with the community through comments or discussions.
 
-Changes made via Lovable will be committed automatically to this repo.
+Your mission: Build a responsive, user-friendly, and secure MERN-based news portal that feels like a blend of Google News, Reddit, and Twitter — but smarter and faster.
 
-**Use your preferred IDE**
+🌟 Core Features:
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+User Authentication
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Sign up / Login using JWT (or OAuth via Google)
 
-Follow these steps:
+Profile management (avatar, bio, preferred categories, etc.)
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Personalized News Feed
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Fetch real-time news from a News API (e.g., NewsAPI.org or GNews).
 
-# Step 3: Install the necessary dependencies.
-npm i
+Filter articles based on user preferences (e.g., Sports, Tech, Finance).
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+Save favorite articles for later reading.
 
-**Edit a file directly in GitHub**
+Search & Filtering
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Global search bar with keyword highlighting.
 
-**Use GitHub Codespaces**
+Filter by source, date, region, or popularity.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+AI-Powered News Summary (Bonus)
 
-## What technologies are used for this project?
+Integrate a simple text summarizer API or custom NLP model.
 
-This project is built with:
+Display concise “Quick Reads” for each article.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Live News Updates (Optional)
 
-## How can I deploy this project?
+Use Socket.io to push real-time updates for breaking news.
 
-Simply open [Lovable](https://lovable.dev/projects/105e2633-ebfe-4b16-99fd-80771d79bf1a) and click on Share -> Publish.
+Community Interaction
 
-## Can I connect a custom domain to my Lovable project?
+Comment section on each article.
 
-Yes, you can!
+Upvote / Downvote system.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+“Trending Discussions” page showing most active threads.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Dark / Light Mode Toggle
+
+Save user preference in local storage.
+
+Admin Dashboard
+
+Manage users and moderate content.
+
+Add or edit custom news stories.
+
+🧩 Advanced Features (Optional Enhancements):
+
+Notification System: Push notifications for breaking news or favorite topics.
+
+Bookmark Collections: Group saved articles into folders (e.g., “Tech Reads”).
+
+Analytics Page: Track trending categories using charts (Recharts or Chart.js).
+
+Multilingual Support: Switch between English and another language.
+
+PWA Features: Offline reading support and installable app.
+
+🎨 UI/UX Goals:
+
+Responsive and mobile-friendly.
+
+Minimalist dashboard layout.
+
+Smooth animations (Framer Motion / React Transition Group).
